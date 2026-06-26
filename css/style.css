@@ -1,0 +1,47 @@
+/* common css start  */
+*{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    box-sizing: border-box;
+   font-family: "Lato", sans-serif;
+}
+a{
+    text-decoration: none;
+
+}
+ul,ol{
+    list-style-type: none;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+/* common css end  */
+.nav-link{
+    margin: 0 20px;
+    color: #959595;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 3%;
+    transition: .4s;
+}
+.nav-link:hover{
+    color: #FD6F00;
+}
+.navbar{
+    padding: 20px 0;
+    background: #1e1e1e;
+}
+.nav-link :hover{
+    color: #FD6F00;
+}
+.mybtn{
+    padding: 12px 40px;
+    border: none;
+    border-radius: 8px;
+    background: #FD6F00;
+    color: white;
+
+}
