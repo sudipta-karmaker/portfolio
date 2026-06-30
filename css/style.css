@@ -5,6 +5,8 @@
     outline: none;
     box-sizing: border-box;
     font-family: "Lato", sans-serif;
+   
+
 }
 
 a {
@@ -27,6 +29,10 @@ p {
     margin: 0;
     padding: 0;
     line-height: 0.8;
+}
+
+body{
+     background: #1E1E1E ;
 }
 
 /* common css end  */
@@ -71,11 +77,13 @@ p {
 #bannerPart {
     padding-top: 100px;
 
-    background: #1e1e1e;
+
+
 }
-.bannerContent{
-padding-top: 236px ;
-padding-bottom: 106px ;
+
+.bannerContent {
+    padding-top: 236px;
+    padding-bottom: 106px;
 }
 
 .bannerContent h4 {
@@ -111,14 +119,16 @@ padding-bottom: 106px ;
     color: transparent;
     padding-bottom: 17px;
 }
-.socialIcon{
+
+.socialIcon {
     display: flex;
     /* margin: 0 20px; */
     column-gap: 20px;
     padding-bottom: 61px;
 }
-.socialIcon a{
-    border: 2px solid  #575757;
+
+.socialIcon a {
+    border: 2px solid #575757;
     width: 40px;
     height: 40px;
     border-radius: 50%;
@@ -127,7 +137,7 @@ padding-bottom: 106px ;
     align-items: center;
     background: transparent;
     opacity: 0.4;
-   color: #BABABA;
+    color: #BABABA;
 
 }
 
@@ -137,21 +147,82 @@ padding-bottom: 106px ;
     background: #FD6F00;
     border-radius: 8px;
     color: #fff;
-     margin-right: 24px;
+    margin-right: 24px;
 
 
 }
 
-.bannerImage{
+.bannerImage {
     filter: grayscale(0%);
     transition: .4s;
-   
+
 }
 
 
-.bannerImage :hover{
+.bannerImage :hover {
     filter: grayscale(100%);
-   
+
 }
 
 /* banner Part end */
+
+
+/* Service Part Start */
+#servicePart {
+    margin: 150px 0;
+}
+
+.serviceHead h2 {
+    font-weight: 700;
+    font-size: 40px;
+    letter-spacing: 3%;
+    color: #FEFEFE;
+    padding-bottom: 18px;
+}
+
+.serviceHead p {
+    font-weight: 500;
+    font-size: 20px;
+    letter-spacing: 3%;
+    line-height: 160%;
+    color: #707070;
+}
+
+.serviceHead {
+    padding-bottom: 80px;
+}
+
+.serviceCard {
+    padding: 34px 30px;
+   background: rgba(255, 255, 255, 0.04) ;
+   border-radius: 24px;
+   margin-bottom: 40px;
+   transition: .4s;
+
+}
+.serviceCard:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    
+    
+}
+  
+.serviceCard h3{
+    padding-top: 16px;
+    padding-bottom: 34px;
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: 3%;
+    line-height: 160%;
+    color: #FD6F00;
+
+}
+.serviceCard p{
+    font-weight: 500;
+    font-size: 20px;
+    letter-spacing: 3%;
+    line-height: 160%;
+    color: #575757;
+    width: 339px;
+}
+
+/* Service Part End */
