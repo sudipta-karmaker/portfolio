@@ -1,0 +1,55 @@
+/* Extra small devices  */
+@media (max-width: 575.98px) {
+.mobileMenu{
+    color: white;
+    font-size: 30px;
+}
+.navbar-nav{
+    background: rgb(54, 53, 53);
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 10px
+}
+.mybtn{
+    display: none;
+}
+.bannerContent {
+    padding-top: 60px;
+    padding-bottom: 106px;
+    text-align: center;
+    text-transform: capitalize;
+}
+.bannerContent h1 {
+    font-size: 50px;
+    
+}
+.socialIcon {
+    justify-content: center;
+}
+.bannerImage{
+    display: none;
+}
+.boom{
+    display: none;
+}
+ }
+
+/* Small devices  */
+@media (min-width: 576px) and (max-width: 767.98px) {
+
+ }
+
+/* Medium devices  */
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+ }
+
+/* Large devices  */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+
+ }
+
+/* Extra large devices */
+@media (min-width: 1200px) {
+
+ }
